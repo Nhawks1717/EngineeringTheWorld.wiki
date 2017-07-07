@@ -5,7 +5,7 @@
 
 <p align ="center"><a href = "https://github.com/Nhawks1717/EngineeringTheWorld/wiki/Switching-World-Generators/#through-curse-client">Through Curse Client</a></p>
 
-<p align ="center"><a href = "https://github.com/Nhawks1717/EngineeringTheWorld/wiki/Switching-World-Generators/through-explorer-windows-only-shown-possible-on-linuxmac">Through Explorer</a></p>
+<p align ="center"><a href = "https://github.com/Nhawks1717/EngineeringTheWorld/wiki/Switching-World-Generators#through-explorer-windows-only-shown-possible-on-linuxmac">Through Explorer</a></p>
 
 ## Through Curse Client
 1. Make sure your Minecraft instance is closed. 
