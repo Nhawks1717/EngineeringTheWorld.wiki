@@ -1,4 +1,4 @@
-<h1>Switch World Generator</h1>
+<h1></h1>
 
 
 <h3 align = "center">Don't like OTG and Biome Bundle world generation? Follow one of the two guides below on how to switch back to Vanilla/BoP generation. Use these methods at your own risk as anything you might do is NOT on us :)</h3>
@@ -6,6 +6,8 @@
 <p align ="center"><a href = "https://github.com/Nhawks1717/EngineeringTheWorld/wiki/Switching-World-Generators/#through-curse-client">Through Curse Client</a></p>
 
 <p align ="center"><a href = "https://github.com/Nhawks1717/EngineeringTheWorld/wiki/Switching-World-Generators#through-explorer-windows-only-shown-possible-on-linuxmac">Through Explorer</a></p>
+
+<h1></h1>
 
 ## Through Curse Client
 1. Make sure your Minecraft instance is closed. 
